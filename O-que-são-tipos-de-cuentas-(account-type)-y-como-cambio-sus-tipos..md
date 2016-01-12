@@ -10,7 +10,9 @@ Para modificar entramos en el menu Contabilidad > Configuración > Cuentas > Tip
 Los campos usados para definir un tipo de cuentas son:
 
 **Tipo de Cuenta:** Nombre del tipo de Cuenta.
+
 **Codigo:** codigo para el tipo de cuenta.
+
 **Categoría Balance / PyG (Perdidas y Ganacias):** Esta Categoria determina en el reporte de Balance y el reporte de cuentas de perdida y ganacia donde se imprime la cuenta.
 
 
