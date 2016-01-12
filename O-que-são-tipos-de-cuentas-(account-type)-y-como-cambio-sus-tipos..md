@@ -15,23 +15,19 @@ Los campos usados para definir un tipo de cuentas son:
 
 **Categoría Balance / PyG (Perdidas y Ganacias):** Esta Categoria determina en el reporte de Balance y el reporte de cuentas de perdida y ganacia donde se imprime la cuenta.
 
+Los tipos habilitados:
 
-Account Type: the name of the account type.
-Code: the code of the account type.
-P&L / BS Category: this category determines where in the Balance Sheet and Profit and Loss reports the account will be printed. 
-There are five types you can use: 
+* Ninguno (/),
+* Perdidas Y Ganancias (Cuentas de ingreso),
+* Perdidas Y Ganancias (Cuentas de Gastos),
+* Balance (Activo),
+* Balance (Pasivo),
 
-No type at all (/), 
-Profit & Loss (Income account),
-Profit & Loss (Expense account),
-Balance Sheet (Asset account = active), 
-Balance Sheet (Liability account = passive).
-Deferral Method: this field indicates how and whether the account will be transferred at financial year closing.
-None means that the account will not be transferred. Typically used for profit and loss accounts.
-Balance means that the account balance will be transferred at year closing. Typically used for balance sheet accounts.
-Detail means that every single entry will be transferred to the next financial year.
-Unreconciled means that only unreconciled (outstanding) entries will be transferred to the next financial year. Typically used for centralisation accounts (accounts payable / accounts receivable).
-Use the View type for accounts that make up the structure of the charts and have no account data inputs of their own.
+Metodo de cierre: Este campo indica como tratar las cuentas al cierre del año:
 
-The Entries Analysis reporting is based on account types, and displays debit, credit and balance per account type.
+1. Ninguno => Esta cuenta no es tranferible al cierre contable, tipicamente utilizados en cuentas de Perdida Y Ganancias 
+2. Saldo  => El saldo es tranferidos al proximo año fiscal.
+3. Detalle => Todo el movimiento es pasado para el proximo año fiscal.
+4. No Conciliado => Usados para cuentas sin concilaciones (pendientes), las entradas son tranferidas para el proximo año. Tipicamente usado para cuentas Centralizadoras (Cuentas por pagar / Cuentas por Recibir)
+
 
