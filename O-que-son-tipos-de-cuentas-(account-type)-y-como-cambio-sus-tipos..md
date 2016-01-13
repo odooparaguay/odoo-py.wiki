@@ -1,6 +1,6 @@
-O que são tipos de cuentas (account type) y como cambio sus tipos.
+O que son tipos de cuentas (account type) y como cambio sus tipos.
 
-Al utilizar el modulo Contabilidad (account) de Odoo, Existe o conceito de tipo de Cuentas, Que tipo de cuentas son usados para que?
+Al utilizar el modulo Contabilidad (account) de Odoo, Tenemos el concepto de tipo de Cuentas, Que tipo de cuentas son usados para que?
 El tipo de cuentas esta associado a la contabilidad, y permite agrupar las cuentas  de diferentes tipos ademas de permitir también definir como tratar las cuentas de cierres fiscales. También es usados para la generar los reportes.  
 
 Es possible acessar los tipos de cuentas por el menu, necesitas tener asignado tu usuario como tecnico (technical) entrando em Configuraciones > Usuarios. y en la sección Usabilidade, marcar Caracteristicas tenicas. Salvar y recargar el sistema con un click en el logotipo de Odoo.
